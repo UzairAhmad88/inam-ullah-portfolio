@@ -3,22 +3,18 @@ import {
   ArrowRight,
   ArrowUpRight,
   Code2,
-  Github,
-  Linkedin,
-  Mail,
-  Menu,
   Palette,
   Smartphone,
   Sparkles,
-  Terminal,
-  X
+  Terminal
 } from "lucide-react";
 import { projects, services, skills, socialLinks } from "@/lib/site-data";
 import { MobileNav } from "@/components/mobile-nav";
 
 export default function Home() {
   return (
-    <main>
+    <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Inam Ullah Hashami home">
           <span className="brand-mark">IH</span>
@@ -33,6 +29,7 @@ export default function Home() {
         </nav>
         <MobileNav />
       </header>
+      <main id="main-content">
 
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
@@ -68,7 +65,7 @@ export default function Home() {
               <p className="indent2"><span className="code-green">&quot;Design&quot;</span></p>
               <p className="indent">]</p>
               <p>{"};"}</p>
-              <p className="code-comment">// always learning, always building.</p>
+              <p className="code-comment">{"// always learning, always building."}</p>
               <div className="cursor-line"><span/></div>
             </div>
           </div>
@@ -143,9 +140,8 @@ export default function Home() {
           {services.map((service, index) => (
             <article className="service-row" key={service.title}>
               <span className="service-number">0{index + 1}</span>
-              <div className="service-icon">{index === 0 ? <Code2/> : index === 1 ? <Terminal/> : index === 2 ? <Palette/> : <Smartphone/>}</div>
+              <div className="service-icon" aria-hidden="true">{index === 0 ? <Code2/> : index === 1 ? <Terminal/> : index === 2 ? <Palette/> : <Smartphone/>}</div>
               <div className="service-copy"><h3>{service.title}</h3><p>{service.description}</p></div>
-              <ArrowUpRight className="service-arrow"/>
             </article>
           ))}
         </div>
@@ -186,6 +182,7 @@ export default function Home() {
           <span>© {new Date().getFullYear()} Inam Ullah Hashami</span>
         </div>
       </footer>
-    </main>
+      </main>
+    </>
   );
 }
