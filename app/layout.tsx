@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Inam Ullah Hashami | Web & Software Developer",
+  title: "Inam Ullah Hashami | Web Developer & UI/UX Designer",
   description:
-    "Portfolio of Inam Ullah Hashami — computer science student, web developer, software developer and designer.",
-  metadataBase: new URL("https://example.com"),
+    "Inam Ullah Hashami is a web developer and UI/UX designer studying computer science at IMSciences, Peshawar.",
   openGraph: {
-    title: "Inam Ullah Hashami | Developer & Designer",
-    description: "Selected work, skills and services by Inam Ullah Hashami.",
+    title: "Inam Ullah Hashami | Web Developer & UI/UX Designer",
+    description: "Web development, software development, and UI/UX design by Inam Ullah Hashami.",
     type: "website"
   }
 };
